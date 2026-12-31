@@ -7,4 +7,4 @@
 
 <!-- Headline -->
 # **Hi there 👋**
-Hi, I'm [Worakarn Ounhattapradit](https://www.linkedin.com/in/worakarn-o/), a self-taught web developer with design background in Thailand.
+Hi, I'm [Worakarn Ounhattapradit](https://www.linkedin.com/in/worakarn-o/),Tech Consultant at Datayolk , a self-taught web developer with design background in Thailand.
